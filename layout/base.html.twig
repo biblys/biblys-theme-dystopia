@@ -24,6 +24,7 @@
   <link rel="stylesheet" href="/theme/styles.css?{{ app.currentSite.getOption('assets_version') }}" />
 
   {% include "layout:_analytics.html.twig" %}
+  {{ app.metaTags|raw }}
 </head>
 
 <body>
